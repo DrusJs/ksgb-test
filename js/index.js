@@ -48,6 +48,21 @@ document.querySelectorAll('.favorite-accordion-info').forEach(function(item) {
     });
 });
 
+document.querySelectorAll('.field-head').forEach(function(item) {
+    let currentItem = item.closest('fieldset');
+    let contentItem = currentItem.querySelector('.field-content');
+    contentItem.style.height = (contentItem.childElementCount*56)-20 + "px"
+
+    item.addEventListener('click', function() {        
+        currentItem.classList.toggle('closed')
+        if (!currentItem.classList.contains('closed')) {
+            contentItem.style.height = contentItem.scrollHeight + "px"
+        } else {
+            contentItem.style.height = "0px"            
+        }
+    });
+});
+
 document.querySelectorAll('.copy-num-button').forEach(function(item) {
     item.addEventListener('click', function() {
         let currentItem = this.closest('.icon-button-num');
