@@ -15,13 +15,27 @@
 </div>
 
 <div id="container">
-    <div class="main-menu-container">
-        <div class="main-menu-item" id="button-favorite" data-menu="menu-section1">
-            <div class="main-menu-item-icon">
-                <img src="img/svg/menu1.svg" alt="1">
+    <div class="header">
+        <div class="header-inner">
+            <div class="header-inner-left">
+                <div class="header-button">
+                    <img src="img/svg/icon_hom.svg" alt="hide">  
+                </div>
+                <div class="header-title" id="header-title">
+                    <h2>Вид установки</h2>
+                    <span class="dot">Гранитная плитка с облицовкой торца</span>
+                </div>
             </div>
-            <div class="main-menu-item-desc">Личный кабинет</div>
+            <div class="header-inner-right">
+                <div class="main-menu-item active">
+                    <div class="main-menu-item-icon">
+                        <img src="img/svg/wall.svg" alt="hide">
+                    </div>                    
+                </div>
+            </div>
         </div>
+    </div>
+    <div class="main-menu-container">
         <div class="main-menu-item" data-menu="menu-section2">
             <div class="main-menu-item-icon">
                 <img src="img/svg/menu2.svg" alt="2">
@@ -40,35 +54,23 @@
             </div>
             <div class="main-menu-item-desc">Торец заливки</div>
         </div>
-        <div class="main-menu-item" data-menu="menu-section9">
+        <div class="main-menu-item dot" data-menu="menu-section9">
             <div class="main-menu-item-icon">
                 <img src="img/svg/menu9.svg" alt="9">
             </div>
             <div class="main-menu-item-desc">Выбор памятника</div>
         </div>
-        <div class="main-menu-item" data-menu="menu-section5">
+        <div class="main-menu-item" id="button-favorite" data-menu="menu-section1">
             <div class="main-menu-item-icon">
-                <img src="img/svg/menu5.svg" alt="5">
+                <img src="img/svg/menu1.svg" alt="1">
             </div>
-            <div class="main-menu-item-desc">Вид ограды</div>
+            <div class="main-menu-item-desc">Личный кабинет</div>
         </div>
-        <div class="main-menu-item" data-menu="menu-section6">
+        <div class="main-menu-item spaced" data-menu="menu-section8">
             <div class="main-menu-item-icon">
-                <img src="img/svg/menu6.svg" alt="6">
+                <img src="img/svg/bottom-icon.svg" alt="8">
             </div>
-            <div class="main-menu-item-desc">Цвет гранита</div>
-        </div>
-        <div class="main-menu-item js-toggle">
-            <div class="main-menu-item-icon">
-                <img src="img/svg/menu7.svg" alt="7">
-            </div>
-            <div class="main-menu-item-desc">Фон окружения</div>
-        </div>
-        <div class="main-menu-item disabled" data-menu="menu-section8">
-            <div class="main-menu-item-icon">
-                <img src="img/svg/menu8.svg" alt="8">
-            </div>
-            <div class="main-menu-item-desc">Корзина</div>
+            <div class="main-menu-item-desc">Надпись</div>
         </div>
     </div>
 
@@ -883,8 +885,6 @@
             </div>
         </div>
 
-
-
         <div class="menu-block scroll-container" id="menu-section6">
             <div class="top-flex">
                 <p class="menu-title">Плитка</p>
@@ -1028,7 +1028,9 @@
         </div>
     </div>
 
+    <div class="bottom-container">
 
+    </div>
 
     <div class="basket-container">
         <div class="basket-head">
@@ -1122,46 +1124,33 @@
     </div>
     
     <div class="base-actions">
-        <button class="base-action-button basket-button" id="basket-button">
-            <img src="img/svg/icon_sostav.svg" alt="Image" width="30">
-            <div class="main-menu-item-desc right-side">Показать состав благоустройства</div>            
+        <button class="base-action-button">             
+            <img src="img/svg/fav-icon.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
         </button>
-        <button class="base-action-button favorite-button" id="favorite-button">
-            <svg width="25" height="25" viewBox="0 0 26 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12.5051 21.6667L12.3221 21.5482C12.0781 21.3704 11.8341 21.1926 11.5901 21.0148L4.3316 13.963C4.20961 13.8445 4.14861 13.7259 4.02662 13.6074C3.90463 13.4889 3.84363 13.3704 3.72164 13.2519C1.89175 10.763 2.13574 7.32594 4.3316 5.13334C6.58846 3.00001 9.94325 2.76297 12.5051 4.42223C15.0059 2.76297 18.4827 3.05927 20.6786 5.13334C22.8744 7.32594 23.1184 10.763 21.2276 13.1926C21.0446 13.4296 20.8616 13.6667 20.6786 13.9037L13.42 21.0148C13.298 21.1333 13.1761 21.1926 13.0541 21.3111C12.9321 21.4296 12.8101 21.4889 12.6881 21.6074L12.5051 21.6667Z" fill="#FFFFFF" stroke="#333333"/>
-            </svg>
-            <div class="main-menu-item-desc right-side hover-remove">Удалить из избранного</div>
-            <div class="main-menu-item-desc right-side hover-add">Добавить в избранное</div>
+        <button class="base-action-button">             
+            <img src="img/svg/icon_like_menedzhera.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
         </button>
-        <button class="base-action-button save-button" id="save-button">            
-            <svg version="1.0" xmlns="http://www.w3.org/2000/svg"
-            width="25" height="25" viewBox="0 0 1250.000000 1280.000000"
-            preserveAspectRatio="xMidYMid meet">
-                <g transform="translate(0.000000,1280.000000) scale(0.100000,-0.100000)"
-                fill="#000000" stroke="none">
-                    <path d="M0 6400 l0 -6400 6250 0 6250 0 -1 5368 0 5367 -1047 1032 -1047
-                    1033 -5202 0 -5203 0 0 -6400z m9390 3555 l0 -1935 -3140 0 -3140 0 0 1935 0
-                    1935 3140 0 3140 0 0 -1935z m1370 -6450 l0 -2455 -4510 0 -4510 0 0 2455 0
-                    2455 4510 0 4510 0 0 -2455z"/>
-                    <path d="M7210 9955 l0 -1205 695 0 695 0 0 1205 0 1205 -695 0 -695 0 0
-                    -1205z"/>
-                    <path d="M2650 4845 l0 -295 3600 0 3600 0 0 295 0 295 -3600 0 -3600 0 0
-                    -295z"/>
-                    <path d="M2652 3518 l3 -293 3595 0 3595 0 3 293 2 292 -3600 0 -3600 0 2
-                    -292z"/>
-                    <path d="M2650 2110 l0 -290 3600 0 3600 0 0 290 0 290 -3600 0 -3600 0 0
-                    -290z"/>
-                </g>
-            </svg>
-            <div class="main-menu-item-desc right-side">Сохранить</div>
+        <button class="base-action-button">             
+            <img src="img/svg/pam-line.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
         </button>
-        <button class="base-action-button hide-pam-button" id="hide-pam-button">            
-            <img src="img/svg/icon-pam.svg" alt="hide">
-            <div class="main-menu-item-desc right-side">Скрыть памятник</div>
+        <button class="base-action-button active">             
+            <img src="img/svg/ogr-line.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
         </button>
-        <button class="base-action-button hide-ogr-button" id="hide-ogr-button">             
-            <img src="img/svg/icon-ograda.svg" alt="hide">      
-            <div class="main-menu-item-desc right-side">Скрыть ограду</div>
+        <button class="base-action-button">             
+            <img src="img/svg/pam-plus.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
+        </button>
+        <button class="base-action-button active">             
+            <img src="img/svg/icon_chelovek.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
+        </button>
+        <button class="base-action-button">             
+            <img src="img/svg/icon_bufer.svg" alt="hide">      
+            <div class="main-menu-item-desc right-side">Надпись</div>
         </button>
     </div>
 </div>
