@@ -38,6 +38,66 @@ if (menuButtons.length > 0) {
     });
 }
 
+document.querySelectorAll('[data-tooltip]').forEach((trigger) => {
+  const tooltipId = trigger.dataset.tooltip;
+  const tooltip = document.getElementById(tooltipId);
+
+  if (!tooltip) return;
+
+  trigger.addEventListener('click', () => {
+    tooltip.classList.toggle('active');
+  });
+
+  tooltip.querySelectorAll('.tooltip-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      tooltip.classList.remove('active');
+    });
+  });
+});
+
+document.querySelectorAll('.color-row').forEach((row) => {
+  const items = row.querySelectorAll('.color-row-item');
+
+  items.forEach((item) => {
+    item.addEventListener('click', () => {
+      items.forEach((el) => el.classList.remove('active'));
+      
+      item.classList.add('active');
+    });
+  });
+});
+
+document.querySelectorAll('.bottom-switch').forEach((row) => {
+  const items = row.querySelectorAll('.switch');
+
+  items.forEach((item) => {
+    item.addEventListener('click', () => {
+      items.forEach((el) => el.classList.remove('active'));
+      
+      item.classList.add('active');
+    });
+  });
+});
+
+document.querySelectorAll('.abs-button-edit').forEach((btn) => {
+  const targetId = btn.dataset.bottom;
+  const targetContainer = document.getElementById(targetId);
+
+  if (targetContainer && targetContainer.classList.contains('bottom-container')) {
+    btn.addEventListener('click', () => {
+      targetContainer.classList.add('active');
+    });
+  }
+});
+
+
+document.querySelectorAll('.abs-button-pin').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('active');
+    });
+});
+
+
 document.getElementById('price-visible-button').addEventListener('click', function() {
     this.classList.toggle('active');
     document.querySelector('.basket-inner').classList.toggle('js-price-visible');
