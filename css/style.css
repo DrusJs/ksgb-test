@@ -58,7 +58,7 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .header-inner {
-    padding: 0 22px;
+    padding: 0 20px 0 22px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -141,9 +141,15 @@ body *::-webkit-scrollbar-thumb {
 .bottom-header {
     display: grid;
     align-items: center;
-    grid-template-columns: 200px 1fr;
+    grid-template-columns: 180px 1fr;
     padding: 10px 0;
     border-bottom: 1px solid #333333;
+}
+
+.bottom-header .head {
+    display: flex;
+    align-items: center;
+    gap: 5px;    
 }
 
 .actions {
@@ -155,9 +161,19 @@ body *::-webkit-scrollbar-thumb {
     align-items: center;
     gap: 9px;
 }
-
-
+.actions-base {
+    width: 100%;
+    padding-left: 20px;
+}
 .actions-button {
+    display: flex;
+    align-items: center;
+    gap: 9px;    
+    border: none;
+    background-color: transparent;
+}
+
+.actions-button-icon {
     width: 30px;
     height: 30px;
     border: none;
@@ -173,6 +189,10 @@ body *::-webkit-scrollbar-thumb {
 
 .actions-button img {
     width: 100%;
+}
+
+.actions-button.left-space {
+    margin-left: auto;
 }
 
 .bottom-switch {
@@ -223,7 +243,7 @@ body *::-webkit-scrollbar-thumb {
     width: 43px;
     height: 43px;
     border-radius: 5px;
-    padding: 4px;
+    padding: 6px;
     background-color: transparent;
     border-radius: 8px;
 }
@@ -278,7 +298,7 @@ body *::-webkit-scrollbar-thumb {
 
 .main-menu-item:hover .main-menu-item-desc,
 .base-action-button:hover .main-menu-item-desc {
-    opacity: 1;
+    /* opacity: 1; */
     pointer-events: none;
     transform: translateX(0px) translateY(0px);
     transition: 0.3s ease-in-out;
@@ -471,25 +491,13 @@ body *::-webkit-scrollbar-thumb {
 
 .radio-item {
     width: 100%;
+    text-align: center;
 }
 
 .radio-item.special-item {
     position: relative;
 }
 
-.radio-item.special-item::after {
-    content: '';
-    width: 60px;
-    height: 62px;
-    display: block;
-    position: absolute;
-    top: 2px;
-    right: 2px;
-    background-image: url("../img/special-item.png");
-    background-position: center center;
-    background-size: 100%;
-    background-repeat: no-repeat;
-}
 
 .radio-content {
     cursor: pointer;
@@ -498,8 +506,9 @@ body *::-webkit-scrollbar-thumb {
     flex-direction: column;
     gap: 6px;
     padding: 8px 30px 8px 8px;
-    background-color: transparent;
-    border-radius: 4px;
+    background-color: #F3F5F9;
+    border: 1px solid transparent;
+    border-radius: 7px;
 }
 
 .radio-content span {
@@ -532,10 +541,10 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .radio-item input:checked+.radio-content {
-    background-color: #F7F6F6;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24px' height='24px'%3E%3Cpath d='M 19.980469 5.9902344 A 1.0001 1.0001 0 0 0 19.292969 6.2929688 L 9 16.585938 L 5.7070312 13.292969 A 1.0001 1.0001 0 1 0 4.2929688 14.707031 L 8.2929688 18.707031 A 1.0001 1.0001 0 0 0 9.7070312 18.707031 L 20.707031 7.7070312 A 1.0001 1.0001 0 0 0 19.980469 5.9902344 z'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-size: 20px;
+    border: 1px solid #B5D884;
     background-position: bottom 8px right 10px;
 
     pointer-events: none;
@@ -761,10 +770,11 @@ body *::-webkit-scrollbar-thumb {
 .scroll-container {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 8px;
     overflow-x: hidden;
     overflow-y: auto;
-    height: calc(100dvh - 60px);
+    height: calc(100dvh - 90px);
+    padding-right: 10px;
 }
 
 .scroll-container.no-spacing {
@@ -774,16 +784,17 @@ body *::-webkit-scrollbar-thumb {
 .menu-block,
 .menu-block.scroll-container {
     position: fixed;
-    top: 0px;
-    left: 80px;
-    width: 500px;
-    background-color: rgba(255, 255, 255, 0.7);
-    padding: 20px 30px 5px;
+    left: 84px;
+    width: 300px;
+    padding: 20px 10px 5px;
     display: none;
     z-index: 23;
-    height: 100dvh;
     overflow-x: hidden;
-    overflow-y: auto;
+    overflow-y: auto;    
+    top: 88px;
+    background-color: #FCFDFE;
+    border-radius: 6px;
+    height: calc(100dvh - 90px);
 }
 
 .menu-block.active {
@@ -1500,11 +1511,10 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .filter-result-count {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    font-size: 14px;
-    color: #535353;
+    border: 1px solid #EDEDED;
+    background-color: #FFFFFF;
+    padding: 4px 8px;
+    border-radius: 7px;
     margin-left: auto;
 }
 

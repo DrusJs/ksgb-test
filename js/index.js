@@ -1,15 +1,42 @@
-window.addEventListener('load', function() {
-    const preloader = document.querySelector('.preloader');
+// window.addEventListener('load', function() {
+//     const preloader = document.querySelector('.preloader');
 
-    setTimeout(() => {
-        preloader.classList.add('hidden');
-    }, 500);
-});
+//     setTimeout(() => {
+//         preloader.classList.add('hidden');
+//     }, 500);
+// });
 
-document.getElementById('basket-button').addEventListener('click', function() {
-    document.querySelector('.basket-container').classList.toggle('active');
-    document.querySelector('.base-actions').classList.toggle('active');
-});
+// document.getElementById('basket-button').addEventListener('click', function() {
+//     document.querySelector('.basket-container').classList.toggle('active');
+//     document.querySelector('.base-actions').classList.toggle('active');
+// });
+
+const menuButtons = document.querySelectorAll('[data-menu]');
+
+if (menuButtons.length > 0) {
+    menuButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const targetId = this.getAttribute('data-menu');
+            const targetMenu = document.getElementById(targetId);
+            
+            if (!targetMenu) return;
+
+            document.querySelectorAll('.menu-block').forEach(menu => {
+                if (menu !== targetMenu) {
+                    menu.classList.remove('active');
+                }
+            });
+            
+            menuButtons.forEach(btn => {
+                if (btn !== button) {
+                    btn.classList.remove('active');
+                }
+            });
+            button.classList.toggle('active')
+            targetMenu.classList.toggle('active');
+        });
+    });
+}
 
 document.getElementById('price-visible-button').addEventListener('click', function() {
     this.classList.toggle('active');
@@ -24,12 +51,6 @@ document.getElementById('sale-visible-button').addEventListener('click', functio
 
 document.getElementById('favorite-button').addEventListener('click', function() {
     this.classList.toggle('active');
-});
-
-document.querySelectorAll('.favorite-accordion-head').forEach(function(head) {
-    head.addEventListener('click', function() {
-        this.closest('.favorite-accordion').classList.toggle('active');
-    });
 });
 
 
@@ -113,32 +134,7 @@ document.querySelectorAll('.js-toggle').forEach(function(btn) {
 
 
 
-const menuButtons = document.querySelectorAll('[data-menu]');
 
-if (menuButtons.length > 0) {
-    menuButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            const targetId = this.getAttribute('data-menu');
-            const targetMenu = document.getElementById(targetId);
-            
-            if (!targetMenu) return;
-
-            document.querySelectorAll('.menu-block').forEach(menu => {
-                if (menu !== targetMenu) {
-                    menu.classList.remove('active');
-                }
-            });
-            
-            menuButtons.forEach(btn => {
-                if (btn !== button) {
-                    btn.classList.remove('active');
-                }
-            });
-            button.classList.toggle('active')
-            targetMenu.classList.toggle('active');
-        });
-    });
-}
 
 
 const fieldsets = document.querySelectorAll('.form-overflow fieldset');
