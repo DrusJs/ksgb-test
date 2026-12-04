@@ -7,6 +7,7 @@ body {
 body {
     background-image: url('../img/bg.png');
     background-size: cover;
+    font-family: 'Inter';
 }
 
 .hidden {
@@ -125,7 +126,7 @@ body *::-webkit-scrollbar-thumb {
 .bottom-section {
     width: 824px;
     height: 232px;
-    padding: 16px;
+    padding: 0px 16px;
     background-color: #FFFFFF;
     border-radius: 6px;
     position: absolute;
@@ -307,6 +308,137 @@ body *::-webkit-scrollbar-thumb {
 
 .favorite-button.active:hover .main-menu-item-desc.hover-add {
     z-index: -1;
+}
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    margin-top: 20px;
+}
+
+.settings-col {
+    border-left: 1px solid #333333;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.settings-grid .settings-col:first-child {
+    border-left: none;
+    padding-left: 0;
+    padding-right: 20px;
+}
+
+.settings-grid .settings-col:last-child {
+    padding-right: 0px;
+}
+
+.settings-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background-color: #F3F5F9;
+    border: 1px solid #F3F5F9;
+    padding: 6px 11px;
+    width: 100%;
+    border-radius: 7px;
+}
+
+.settings-btn.active {
+    background-color: #EBF3FE;
+    border: 1px solid #B5D884;
+}
+
+.settings-btn img {
+    width: 13px;
+}
+
+.color-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 36px;
+    grid-template-rows: 48px;
+    gap: 15px;
+    align-items: center;
+}
+
+.color-row.sm {
+    grid-template-columns: 48px 48px;
+}
+
+.color-row span {
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+.color-row-item {
+    border-radius: 7px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.color-row-item.active {
+    border: 1px solid #B5D884;    
+}
+
+.color-row-item img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.color-row-item.long {
+    grid-column: span 3;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 4px;
+}
+
+.checkbox-item span {
+    font-size: 14px;
+    color: #606060;
+}
+
+.checkbox {
+  position: relative;
+  display: inline-block;
+  width: 58px;
+  height: 32px;
+  background-color: #ECF3FE;
+  border-radius: 32px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.checkbox span {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 26px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); 
+  transition: transform 0.3s ease;
+}
+
+.hidden:checked + .checkbox {
+  background-color: #B5D884;
+}
+
+.hidden:checked + .checkbox span {
+  transform: translateX(26px);
 }
 
 

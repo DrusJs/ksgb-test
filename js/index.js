@@ -49,9 +49,6 @@ document.getElementById('sale-visible-button').addEventListener('click', functio
     document.querySelector('.basket-total').classList.toggle('js-sale-visible');
 });
 
-document.getElementById('favorite-button').addEventListener('click', function() {
-    this.classList.toggle('active');
-});
 
 
 document.querySelectorAll('.favorite-accordion-info').forEach(function(item) {
