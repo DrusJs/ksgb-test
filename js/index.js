@@ -127,22 +127,22 @@ document.querySelectorAll('.accordion-head').forEach(function(btn) {
     });
 });
 
-document.querySelectorAll('[data-tooltip]').forEach((trigger) => {
-  const tooltipId = trigger.dataset.tooltip;
-  const tooltip = document.getElementById(tooltipId);
+// document.querySelectorAll('[data-tooltip]').forEach((trigger) => {
+//   const tooltipId = trigger.dataset.tooltip;
+//   const tooltip = document.getElementById(tooltipId);
 
-  if (!tooltip) return;
+//   if (!tooltip) return;
 
-  trigger.addEventListener('click', () => {
-    tooltip.classList.toggle('active');
-  });
+//   trigger.addEventListener('click', () => {
+//     tooltip.classList.toggle('active');
+//   });
 
-  tooltip.querySelectorAll('.tooltip-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      tooltip.classList.remove('active');
-    });
-  });
-});
+//   tooltip.querySelectorAll('.tooltip-btn').forEach((btn) => {
+//     btn.addEventListener('click', () => {
+//       tooltip.classList.remove('active');
+//     });
+//   });
+// });
 
 
 

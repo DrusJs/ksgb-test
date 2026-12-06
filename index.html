@@ -1058,56 +1058,6 @@
                     <h2>Плитка</h2>
                     <span>Полная1</span>
                 </div>
-                <div class="actions actions-flex hidden">
-                    <div class="actions-3d actions-flex">
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_otzerkalit.svg" alt="">
-                            </div>
-                            <span>Отзеркалить</span>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/dubl.svg" alt="">
-                            </div>
-                            <span>Дублировать</span>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/podv.svg" alt="">
-                            </div>
-                            <span>Подвинуть</span>
-                        </button>
-                    </div>
-                    <div class="actions-base actions-flex">
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_korzina.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/eye-hide.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_bufer.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button left-space">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_strelka_nazad_on.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_strelka_vpered_on.svg" alt="">
-                            </div>
-                        </button>
-                    </div>
-
-                </div>
             </div>
             <div class="bottom-switch">
                 <div class="switch active">
@@ -1118,25 +1068,50 @@
                 </div>
             </div>
             <div class="bottom-settings">
+                <div class="settings-col main-col">
+                    <button class="settings-btn active">
+                        <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
+                        <span>один цвет все детали</span>
+                    </button>
+                    <button class="settings-btn" data-tooltip="settings">
+                        <img src="img/svg/icon_tsvet_gruppa.svg" alt="" class="icon">
+                        <span>цвет по зонам</span>
+                    </button>
+                    <div class="tooltip-accept">
+                        <p>Замена цвета по зонам доступна в другой раскладке</p>
+                        <h3>Заменить раскладку?</h3>
+                        <div class="tooltip-action">
+                            <button class="tooltip-btn">Да</button>
+                            <button class="tooltip-btn">Нет</button>
+                        </div>
+                    </div>
+                </div>
                 <div class="settings-grid active">
                     <div class="settings-col">
-                        <button class="settings-btn active">
-                            <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
-                            <span>один цвет все детали</span>
-                        </button>
-                        <button class="settings-btn" data-tooltip="settings">
-                            <img src="img/svg/icon_tsvet_gruppa.svg" alt="" class="icon">
-                            <span>цвет по зонам</span>
-                        </button>
-                        <div class="tooltip-accept" id="settings">
-                            <p>Замена цвета по зонам доступна в другой раскладке</p>
-                            <h3>Заменить раскладку?</h3>
-                            <div class="tooltip-action">
-                                <button class="tooltip-btn">Да</button>
-                                <button class="tooltip-btn">Нет</button>
+                        <div class="color-row">
+                            <div class="color-row-item long active">
+                                <img src="img/materlong.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
                             </div>
                         </div>
                     </div>
+                    <div class="settings-col">
+                        <div class="color-row sm">
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-grid">
                     <div class="settings-col">
                         <div class="color-row">
                             <div class="color-row-item long active">
@@ -1175,24 +1150,6 @@
                     </div>
                 </div>
                 <div class="settings-grid">
-                    <div class="settings-col">
-                        <button class="settings-btn active">
-                            <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
-                            <span>один цвет все детали</span>
-                        </button>
-                        <button class="settings-btn" data-tooltip="settings">
-                            <img src="img/svg/icon_tsvet_gruppa.svg" alt="" class="icon">
-                            <span>цвет по зонам</span>
-                        </button>
-                        <div class="tooltip-accept" id="settings">
-                            <p>Замена цвета по зонам доступна в другой раскладке</p>
-                            <h3>Заменить раскладку?</h3>
-                            <div class="tooltip-action">
-                                <button class="tooltip-btn">Да</button>
-                                <button class="tooltip-btn">Нет</button>
-                            </div>
-                        </div>
-                    </div>
                     <div class="settings-col">
                         <div class="color-row">
                             <div class="color-row-item long active">
@@ -1238,95 +1195,104 @@
                     <h2>Памятник №1</h2>
                     <span>M22</span>
                 </div>
-                <div class="actions actions-flex">
-                    <div class="actions-3d actions-flex">
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_otzerkalit.svg" alt="">
-                            </div>
-                            <span>Отзеркалить</span>
-                        </button>
-                        <button class="actions-button hidden">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/dubl.svg" alt="">
-                            </div>
-                            <span>Дублировать</span>
-                        </button>
-                        <button class="actions-button hidden">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/podv.svg" alt="">
-                            </div>
-                            <span>Подвинуть</span>
-                        </button>
-                    </div>
-                    <div class="actions-base actions-flex">
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_korzina.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/eye-hide.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_bufer.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button left-space">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_strelka_nazad_on.svg" alt="">
-                            </div>
-                        </button>
-                        <button class="actions-button">
-                            <div class="actions-button-icon">
-                                <img src="img/svg/icon_strelka_vpered_on.svg" alt="">
-                            </div>
-                        </button>
-                    </div>
-
-                </div>
             </div>
-            <div class="bottom-switch">
+            <div class="bottom-switch disabled">
                 <div class="switch active">
-                    <img src="img/svg/icon_stela.svg" alt="">
-                    <span>Стела</span>
+                    <span>Балки</span>
                 </div>
                 <div class="switch">
-                    <img src="img/svg/icon_postament.svg" alt="">
-                    <span>Постамент</span>
+                    <span>Столбики</span>
                 </div>
                 <div class="switch">
-                    <img src="img/svg/icon_tsvetnik.svg" alt="">
-                    <span>Цветник</span>
+                    <span>Шары</span>
                 </div>
                 <div class="switch">
-                    <img src="img/svg/icon_plita.svg" alt="">
-                    <span>Плита</span>
+                    <span>Столешница</span>
                 </div>
             </div>
             <div class="bottom-settings">
-                <div class="settings-grid">
+                <div class="settings-col main-col">
+                    <button class="settings-btn active">
+                        <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
+                        <span>один цвет все детали</span>
+                    </button>
+                    <button class="settings-btn" data-tooltip="settings">
+                        <img src="img/svg/icon_tsvet_gruppa.svg" alt="" class="icon">
+                        <span>цвет по зонам</span>
+                    </button>
+                    <div class="tooltip-accept" id="settings">
+                        <p>Замена цвета по зонам доступна в другой раскладке</p>
+                        <h3>Заменить раскладку?</h3>
+                        <div class="tooltip-action">
+                            <button class="tooltip-btn">Да</button>
+                            <button class="tooltip-btn">Нет</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-grid active">
                     <div class="settings-col">
-                        <button class="settings-btn active">
-                            <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
-                            <span>один цвет все детали</span>
-                        </button>
-                        <button class="settings-btn" data-tooltip="settings">
-                            <img src="img/svg/icon_tsvet_gruppa.svg" alt="" class="icon">
-                            <span>цвет по зонам</span>
-                        </button>
-                        <div class="tooltip-accept" id="settings">
-                            <p>Замена цвета по зонам доступна в другой раскладке</p>
-                            <h3>Заменить раскладку?</h3>
-                            <div class="tooltip-action">
-                                <button class="tooltip-btn">Да</button>
-                                <button class="tooltip-btn">Нет</button>
+                        <div class="color-row">
+                            <div class="color-row-item long active">
+                                <img src="img/materlong.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
                             </div>
                         </div>
                     </div>
+                    <div class="settings-col">
+                        <div class="color-row sm">
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-grid">
+                    <div class="settings-col">
+                        <div class="color-row">
+                            <div class="color-row-item long active">
+                                <img src="img/materlong.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <span>Зона 1</span>
+                        </div>
+                        <div class="color-row">
+                            <div class="color-row-item active">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item long">
+                                <img src="img/materlong.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <span>Зона 2</span>
+                        </div>
+                    </div>
+                    <div class="settings-col">
+                        <div class="color-row sm">
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-grid">
                     <div class="settings-col">
                         <div class="color-row">
                             <div class="color-row-item long active">

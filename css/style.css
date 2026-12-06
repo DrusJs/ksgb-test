@@ -436,10 +436,15 @@ body *::-webkit-scrollbar-thumb {
     z-index: -1;
 }
 
+.bottom-settings {
+    display: flex;
+}
+
 .settings-grid {
     display: none;
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: 2fr 1fr;
     margin-top: 20px;
+    min-height: 110px;
 }
 
 .settings-grid.active {
@@ -455,10 +460,12 @@ body *::-webkit-scrollbar-thumb {
     gap: 6px;
 }
 
-.settings-grid .settings-col:first-child {
+.settings-col.main-col {    
     border-left: none;
     padding-left: 0;
     padding-right: 20px;
+    margin-top: 20px;
+    min-width: 200px;
 }
 
 .settings-grid .settings-col:last-child {
@@ -618,7 +625,7 @@ body *::-webkit-scrollbar-thumb {
 
 .title {
     margin-bottom: 20px;
-    margin-top: 20px;
+    margin-top: 0;
     font-size: 14px;
     font-weight: 500;
 }
@@ -1816,7 +1823,7 @@ body *::-webkit-scrollbar-thumb {
     display: none;
     left: 0;
     top: 80px;
-    padding: 2px 2px 2px 8px;
+    padding: 2px 8px 2px 8px;
     z-index: 2;
     background-color: transparent;
 }
@@ -1928,7 +1935,7 @@ body *::-webkit-scrollbar-thumb {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    height: calc(100vh - 220px);
+    height: calc(100vh - 246px);
     overflow-x: hidden;
     overflow-y: auto;
     position: relative;
