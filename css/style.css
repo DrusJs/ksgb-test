@@ -116,12 +116,16 @@ body *::-webkit-scrollbar-thumb {
 
 }
 
+.header-inner-left.show .header-title {
+    display: flex;
+}
+
 .header-inner-left.edit .header-title {
     display: none;
 }
 
 .header-title {
-    display: flex;
+    display: none;
     align-items: center;
     gap: 28px;    
     padding-left: 20px;
@@ -139,6 +143,7 @@ body *::-webkit-scrollbar-thumb {
     padding: 9px 14px 11px;
     background-color: #F3F5F9;
     border-radius: 6px;
+    display: none;
 }
 
 .dot {
@@ -252,14 +257,15 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .bottom-switch {
-    box-shadow: 0px 0px 5px 5px #F2F2F2;
+    /* box-shadow: 0px 0px 5px 5px #F2F2F2; */
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 4px 20px;
+    margin-top: 5px;
     width: 100%;
     gap: 14px;
-    background-color: #F2F2F2;
+    background-color: rgba(255, 255, 255, 0.5);
     border-radius: 5px;
 }
 
@@ -309,8 +315,8 @@ body *::-webkit-scrollbar-thumb {
     border-radius: 7px;
 }
 .bottom-switch .switch.active {
-    border: 1px solid #FFFFFF;
-    background-color: #EBF3FE;
+    border: 1px solid #F3F5F9;
+    background-color: #F3F5F9;
 }
 
 .bottom-switch .switch img {
@@ -369,6 +375,24 @@ body *::-webkit-scrollbar-thumb {
 
 .main-menu-item.active .main-menu-item-icon {
     background-color: #ECF3FE;
+}
+
+.main-menu-item.active {
+    position: relative;
+}
+
+.main-menu-item.active::after {
+    content: '';
+    display: block;
+    min-width: 14px;
+    width: 14px;
+    height: 14px;
+    border: 3px solid #F6F9FD;
+    background-color: #2680EB;
+    border-radius: 100%;
+    position: absolute;
+    top: -3px;
+    right: -3px;
 }
 
 .main-menu-item-desc {
@@ -828,6 +852,10 @@ body *::-webkit-scrollbar-thumb {
     height: 22px;
     cursor: pointer;
     display: flex;
+}
+.abs-button-edit.span2 {
+    top: 48px;
+    right: 14px;
 }
 .abs-button-pin.active path {
     fill: #333333;

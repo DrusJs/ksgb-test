@@ -12,31 +12,63 @@ document.getElementById('basket-button').addEventListener('click', function() {
 });
 
 const menuButtons = document.querySelectorAll('[data-menu]');
+const header = document.querySelector('#header-title h2');
+const headerSpan = document.querySelector('#header-title span');
+const headerParent = header?.closest('.header-inner-left');
+
+function syncHeaderSubtitle(container) {
+  if (!headerSpan) return;
+
+  const active = container?.querySelector('[data-subtitle] input:checked'); 
+
+  if (active && active.dataset.subtitle) {
+    headerSpan.textContent = active.dataset.subtitle;
+    headerSpan.style.display = 'flex';
+  } else {
+    headerSpan.textContent = '';
+    headerSpan.style.display = 'none';
+  }
+}
 
 if (menuButtons.length > 0) {
-    menuButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            const targetId = this.getAttribute('data-menu');
-            const targetMenu = document.getElementById(targetId);
-            
-            if (!targetMenu) return;
+  menuButtons.forEach(button => {
+    button.addEventListener('click', function () {
+      const targetId = this.getAttribute('data-menu');
+      const targetMenu = document.getElementById(targetId);
 
-            document.querySelectorAll('.menu-block').forEach(menu => {
-                if (menu !== targetMenu) {
-                    menu.classList.remove('active');
-                }
-            });
-            
-            menuButtons.forEach(btn => {
-                if (btn !== button) {
-                    btn.classList.remove('active');
-                }
-            });
-            button.classList.toggle('active')
-            targetMenu.classList.toggle('active');
-        });
+      if (!targetMenu || !header || !headerParent) return;
+
+      document.querySelectorAll('.menu-block').forEach(menu => {
+        if (menu !== targetMenu) menu.classList.remove('active');
+      });
+      menuButtons.forEach(btn => {
+        if (btn !== button) btn.classList.remove('active');
+      });
+
+      const willOpen = !targetMenu.classList.contains('active');
+
+      if (willOpen) {
+        header.textContent = targetMenu.getAttribute('data-title') || '';
+        headerParent.classList.add('show');
+        syncHeaderSubtitle(targetMenu);
+      } else {
+        headerParent.classList.remove('show');
+      }
+
+      button.classList.toggle('active');
+      targetMenu.classList.toggle('active');
     });
+  });
 }
+
+document.querySelectorAll('[data-subtitle]').forEach((el) => {
+  el.addEventListener('click', () => {
+    if (!headerSpan) return;
+
+    headerSpan.style.display = 'flex';
+    headerSpan.textContent = el.dataset.subtitle;
+  });
+});
 
 document.querySelectorAll('.favorite-accordion-price .price-visible-button').forEach(function(btn) {
     btn.addEventListener('click', function() {        
