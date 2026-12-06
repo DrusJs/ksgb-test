@@ -6,10 +6,10 @@
 //     }, 500);
 // });
 
-// document.getElementById('basket-button').addEventListener('click', function() {
-//     document.querySelector('.basket-container').classList.toggle('active');
-//     document.querySelector('.base-actions').classList.toggle('active');
-// });
+document.getElementById('basket-button').addEventListener('click', function() {
+    document.querySelector('.basket-container').classList.toggle('active');
+    document.querySelector('.base-actions').classList.toggle('active');
+});
 
 const menuButtons = document.querySelectorAll('[data-menu]');
 
@@ -38,6 +38,39 @@ if (menuButtons.length > 0) {
     });
 }
 
+document.querySelectorAll('.favorite-accordion-price .price-visible-button').forEach(function(btn) {
+    btn.addEventListener('click', function() {        
+        if (this.closest('.favorite-accordion-price').classList.contains('active')) {
+            this.closest('.favorite-accordion-price').classList.remove('js-sale-visible');            
+        }
+
+        this.closest('.favorite-accordion-price').classList.toggle('active');
+    });
+});
+document.querySelectorAll('.favorite-accordion-price .sale-visible-button').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        this.closest('.favorite-accordion-price').classList.toggle('js-sale-visible');
+    });
+});
+
+document.querySelectorAll('.accordion-head').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        const accordion = this.closest('.accordion');
+        const dropdown = accordion.querySelector('.accordion-dropdown');
+        
+        if (accordion.classList.contains('active')) {
+            accordion.classList.remove('active');
+            accordion.style.height = '54px';
+            accordion.style.maxHeight = '54px';
+        } else {
+            const contentHeight = dropdown.scrollHeight;
+            accordion.classList.add('active');
+            accordion.style.height = `calc(58px + ${contentHeight}px)`;
+            accordion.style.maxHeight = `calc(58px + ${contentHeight}px)`;
+        }
+    });
+});
+
 document.querySelectorAll('[data-tooltip]').forEach((trigger) => {
   const tooltipId = trigger.dataset.tooltip;
   const tooltip = document.getElementById(tooltipId);
@@ -51,6 +84,20 @@ document.querySelectorAll('[data-tooltip]').forEach((trigger) => {
   tooltip.querySelectorAll('.tooltip-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       tooltip.classList.remove('active');
+    });
+  });
+});
+
+
+
+document.querySelectorAll('.settings-col').forEach((row) => {
+  const items = row.querySelectorAll('.settings-btn');
+
+  items.forEach((item) => {
+    item.addEventListener('click', () => {
+      items.forEach((el) => el.classList.remove('active'));
+      
+      item.classList.add('active');
     });
   });
 });
@@ -69,12 +116,15 @@ document.querySelectorAll('.color-row').forEach((row) => {
 
 document.querySelectorAll('.bottom-switch').forEach((row) => {
   const items = row.querySelectorAll('.switch');
+  const grids = row.nextElementSibling.querySelectorAll('.settings-grid');
 
-  items.forEach((item) => {
+  items.forEach((item, index) => {
     item.addEventListener('click', () => {
       items.forEach((el) => el.classList.remove('active'));
-      
+      grids.forEach((el) => el.classList.remove('active'));
+
       item.classList.add('active');
+      grids[index]?.classList.add('active');
     });
   });
 });
@@ -149,38 +199,7 @@ document.querySelectorAll('.copy-num-button').forEach(function(item) {
     });
 });
 
-document.querySelectorAll('.favorite-accordion-price .price-visible-button').forEach(function(btn) {
-    btn.addEventListener('click', function() {        
-        if (this.closest('.favorite-accordion-price').classList.contains('active')) {
-            this.closest('.favorite-accordion-price').classList.remove('js-sale-visible');            
-        }
 
-        this.closest('.favorite-accordion-price').classList.toggle('active');
-    });
-});
-document.querySelectorAll('.favorite-accordion-price .sale-visible-button').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-        this.closest('.favorite-accordion-price').classList.toggle('js-sale-visible');
-    });
-});
-
-document.querySelectorAll('.accordion-head').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-        const accordion = this.closest('.accordion');
-        const dropdown = accordion.querySelector('.accordion-dropdown');
-        
-        if (accordion.classList.contains('active')) {
-            accordion.classList.remove('active');
-            accordion.style.height = '54px';
-            accordion.style.maxHeight = '54px';
-        } else {
-            const contentHeight = dropdown.scrollHeight;
-            accordion.classList.add('active');
-            accordion.style.height = `calc(58px + ${contentHeight}px)`;
-            accordion.style.maxHeight = `calc(58px + ${contentHeight}px)`;
-        }
-    });
-});
 
 
 document.querySelectorAll('.js-toggle').forEach(function(btn) {

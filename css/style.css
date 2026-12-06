@@ -409,9 +409,13 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .settings-grid {
-    display: grid;
+    display: none;
     grid-template-columns: 1fr 2fr 1fr;
     margin-top: 20px;
+}
+
+.settings-grid.active {
+    display: grid;
 }
 
 .settings-col {
@@ -637,17 +641,18 @@ body *::-webkit-scrollbar-thumb {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    padding: 26px 30px;
-    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px 10px 5px;
+    background-color: rgba(255, 255, 255, 0.8);
     position: fixed;
     z-index: 22;
-    top: 0;
-    right: -550px;
+    top: 88px;
+    right: -500px;
     width: 100%;
-    max-width: 550px;
+    max-width: 500px;
     transition: right 0.4s ease-in-out;
     pointer-events: none;
-    height: 100dvh;
+    height: calc(100dvh - 90px);
+    border-radius: 7px;
 }
 
 .basket-container.active {
@@ -743,9 +748,10 @@ body *::-webkit-scrollbar-thumb {
     position: absolute;
     flex-direction: column;
     top: 62px;
-    left: -30px;
-    width: calc(100% + 60px);
-    height: calc(100dvh - 110px);
+    left: 0px;
+    width: 100%;
+    border-radius: 7px;
+    height: calc(100dvh - 222px);
     background-color: #FCFCFC;
     padding: 20px 30px;
     gap: 10px;
@@ -1047,13 +1053,13 @@ body *::-webkit-scrollbar-thumb {
     flex-direction: column;
     gap: 10px;
     position: fixed;
-    top: 88px;
+    top: 89px;
     right: 16px;
     transition: right 0.4s ease-in-out;
 }
 
 .base-actions.active {
-    right: 560px;
+    right: 510px;
 }
 
 .base-action-button {
@@ -1110,7 +1116,7 @@ body *::-webkit-scrollbar-thumb {
     gap: 8px;
     overflow-x: hidden;
     overflow-y: auto;
-    height: calc(100dvh - 90px);
+    height: calc(100dvh - 130px);
     padding-right: 10px;
 }
 
@@ -1777,8 +1783,8 @@ body *::-webkit-scrollbar-thumb {
     position: absolute;
     display: none;
     left: 0;
-    top: 110px;
-    padding: 20px;
+    top: 80px;
+    padding: 2px 2px 2px 8px;
     z-index: 2;
     background-color: transparent;
 }

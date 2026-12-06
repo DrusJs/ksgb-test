@@ -17,7 +17,7 @@
 <div id="container">
     <div class="header">
         <div class="header-inner">
-            <div class="header-inner-left edit">
+            <div class="header-inner-left">
                 <div class="header-button" data-menu="menu-section1">
                     <img src="img/svg/icon_hom.svg" alt="hide">  
                 </div>
@@ -35,7 +35,7 @@
                 </div>
             </div>
             <div class="header-inner-right">
-                <div class="main-menu-item active">
+                <div class="main-menu-item" id="basket-button">
                     <div class="main-menu-item-icon">
                         <img src="img/svg/wall.svg" alt="hide">
                     </div>                    
@@ -83,7 +83,7 @@
     </div>
 
     <div class="menu"> 
-        <div class="menu-block scroll-container" id="menu-section1">
+        <div class="menu-block scroll-container" id="menu-section1" data-title="Личный кабинет">
             <div class="top-flex">
                 <p class="name-text">Парфёнова Ирина Сергеевна</p>
                 <button class="button-primary button-fit shad">Выйти</button>
@@ -588,7 +588,7 @@
             </div>
         </div>
 
-        <div class="menu-block scroll-container" id="menu-section2">
+        <div class="menu-block scroll-container" id="menu-section2" data-title="Размер участка">
             <div class="scroll-container">
                 <div class="radio-item">
                     <input type="radio" name="ms2-i1" id="ms2-i1" class="hidden">
@@ -677,7 +677,7 @@
             </div>
         </div>
 
-        <div class="menu-block scroll-container" id="menu-section3">
+        <div class="menu-block scroll-container" id="menu-section3" data-title="Вид установки">
             <div class="scroll-container">      
                 <div class="radio-item">
                     <input type="radio" name="ms3-i1" id="ms3-i1" class="hidden">
@@ -703,7 +703,7 @@
             </div>      
         </div>
 
-        <div class="menu-block scroll-container" id="menu-section4">
+        <div class="menu-block scroll-container" id="menu-section4" data-title="Раскладка плитки">
             <div class="scroll-container">                 
                 <div class="radio-item">
                     <input type="radio" name="ms4-i1" id="ms4-i1" class="hidden">
@@ -718,7 +718,7 @@
             </div>  
         </div>
 
-        <div class="menu-block scroll-container" id="menu-section5">
+        <div class="menu-block scroll-container" id="menu-section5" data-title="  ">
             <div class="menu-block-inner">
                 <div class="filter-head">
                     <div class="filter-icon">
@@ -836,7 +836,7 @@
             </div>
         </div>
 
-        <div class="menu-block scroll-container" id="menu-section6">
+        <div class="menu-block scroll-container" id="menu-section6" data-title="  ">
             <div class="material-actions">                
                 <div class="radio-item">
                     <input type="radio" name="ms51-i1" id="ms51-i1" class="hidden" checked>
@@ -923,13 +923,13 @@
             </div>        
         </div>
 
-        <div class="menu-block scroll-container" id="menu-section8">
+        <div class="menu-block scroll-container" id="menu-section8" data-title="  ">
             <div class="top-flex">
                 <p class="menu-title">Корзина</p>
             </div>
             
         </div>
-        <div class="menu-block scroll-container" id="menu-section9">
+        <div class="menu-block scroll-container" id="menu-section9" data-title="Выбор памятника">
             <div class="search-sec">
                 <img src="img/svg/pam-search.svg" alt="">
                 <input type="text" class="search-input" placeholder="поиска по артикулу">
@@ -1064,10 +1064,10 @@
         <div class="bottom-container" id="bottom-plitka">
             <div class="bottom-header">
                 <div class="head">
-                    <h2>Памятник №1</h2>
-                    <span>M22</span>
+                    <h2>Плитка</h2>
+                    <span>Полная1</span>
                 </div>
-                <div class="actions actions-flex">
+                <div class="actions actions-flex hidden">
                     <div class="actions-3d actions-flex">
                         <button class="actions-button">
                             <div class="actions-button-icon">
@@ -1120,24 +1120,14 @@
             </div>
             <div class="bottom-switch">
                 <div class="switch active">
-                    <img src="img/svg/icon_stela.svg" alt="">
-                    <span>Стела</span>
+                    <span>Основная</span>
                 </div>
                 <div class="switch">
-                    <img src="img/svg/icon_postament.svg" alt="">
-                    <span>Постамент</span>
-                </div>
-                <div class="switch">
-                    <img src="img/svg/icon_tsvetnik.svg" alt="">
-                    <span>Цветник</span>
-                </div>
-                <div class="switch">
-                    <img src="img/svg/icon_plita.svg" alt="">
-                    <span>Плита</span>
+                    <span>Торцевая</span>
                 </div>
             </div>
             <div class="bottom-settings">
-                <div class="settings-grid">
+                <div class="settings-grid active">
                     <div class="settings-col">
                         <button class="settings-btn active">
                             <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
@@ -1163,6 +1153,62 @@
                             </div>
                             <div class="color-row-item">
                                 <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <span>Зона 1</span>
+                        </div>
+                        <div class="color-row">
+                            <div class="color-row-item active">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item long">
+                                <img src="img/materlong.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <span>Зона 2</span>
+                        </div>
+                    </div>
+                    <div class="settings-col">
+                        <div class="color-row sm">
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/mater.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-grid">
+                    <div class="settings-col">
+                        <button class="settings-btn active">
+                            <img src="img/svg/icon_odin_tsvet.svg" alt="" class="icon">
+                            <span>один цвет все детали</span>
+                        </button>
+                        <button class="settings-btn" data-tooltip="settings">
+                            <img src="img/svg/icon_tsvet_gruppa.svg" alt="" class="icon">
+                            <span>цвет по зонам</span>
+                        </button>
+                        <div class="tooltip-accept" id="settings">
+                            <p>Замена цвета по зонам доступна в другой раскладке</p>
+                            <h3>Заменить раскладку?</h3>
+                            <div class="tooltip-action">
+                                <button class="tooltip-btn">Да</button>
+                                <button class="tooltip-btn">Нет</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-col">
+                        <div class="color-row">
+                            <div class="color-row-item long active">
+                                <img src="img/material22.png" alt="">
+                            </div>
+                            <div class="color-row-item">
+                                <img src="img/ma" alt="">
                             </div>
                             <div class="color-row-item">
                                 <img src="img/mater.png" alt="">
