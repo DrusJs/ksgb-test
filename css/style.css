@@ -495,7 +495,7 @@ body *::-webkit-scrollbar-thumb {
 
 .color-row {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 36px;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     grid-template-rows: 48px;
     gap: 15px;
     align-items: center;

@@ -47,7 +47,7 @@ if (menuButtons.length > 0) {
       menuButtons.forEach(btn => {
         if (btn !== button) btn.classList.remove('active');
       });
-      document.querySelectorAll('bottom-container').forEach( el => {
+      document.querySelectorAll('.bottom-container').forEach( el => {
         el.classList.remove("active")
       })
       const willOpen = !targetMenu.classList.contains('active');
