@@ -19,7 +19,10 @@ const headerParent = header?.closest('.header-inner-left');
 function syncHeaderSubtitle(container) {
   if (!headerSpan) return;
 
-  const active = container?.querySelector('[data-subtitle] input:checked'); 
+  const active = container
+    ? [...container.querySelectorAll('[data-subtitle]')]
+        .find(el => el.querySelector('input[type="radio"]:checked'))
+    : null;
 
   if (active && active.dataset.subtitle) {
     headerSpan.textContent = active.dataset.subtitle;
@@ -53,6 +56,10 @@ if (menuButtons.length > 0) {
         syncHeaderSubtitle(targetMenu);
       } else {
         headerParent.classList.remove('show');
+        if (headerSpan) {
+          headerSpan.textContent = '';
+          headerSpan.style.display = 'none';
+        }
       }
 
       button.classList.toggle('active');
@@ -61,12 +68,29 @@ if (menuButtons.length > 0) {
   });
 }
 
+document.querySelectorAll('input[type="radio"]').forEach((input) => {
+  input.addEventListener('change', () => {
+    if (!input.checked) return;
+
+    const item = input.closest('[data-subtitle]');
+    if (!item || !headerSpan) return;
+
+    headerSpan.style.display = 'flex';
+    headerSpan.textContent = item.dataset.subtitle;
+  });
+});
+
 document.querySelectorAll('[data-subtitle]').forEach((el) => {
   el.addEventListener('click', () => {
     if (!headerSpan) return;
 
-    headerSpan.style.display = 'flex';
-    headerSpan.textContent = el.dataset.subtitle;
+    requestAnimationFrame(() => {
+      const input = el.querySelector('input[type="radio"]');
+      if (!input || !input.checked) return;
+
+      headerSpan.style.display = 'flex';
+      headerSpan.textContent = el.dataset.subtitle;
+    });
   });
 });
 
