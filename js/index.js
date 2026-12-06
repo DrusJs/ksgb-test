@@ -187,7 +187,7 @@ document.querySelectorAll('.bottom-switch').forEach((row) => {
   });
 });
 
-document.querySelectorAll('.abs-button-edit').forEach((btn) => {
+document.querySelectorAll('[data-bottom]').forEach((btn) => {
   const targetId = btn.dataset.bottom;
   const targetContainer = document.getElementById(targetId);
 
