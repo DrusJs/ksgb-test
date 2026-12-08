@@ -718,8 +718,13 @@ body.clear .bottom-switch {
     background-repeat: no-repeat;
     background-size: 16px;
     background-position: bottom 6px right 6px;
+    background-color: #EBF3FE;
 
     pointer-events: none;
+}
+
+.grid-item.long.active p {
+    background-color: #EBF3FE;    
 }
 
 .bottom-tag {
