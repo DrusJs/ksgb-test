@@ -156,6 +156,18 @@ document.querySelectorAll('.settings-col').forEach((row) => {
   });
 });
 
+document.querySelectorAll('.pam-grid').forEach((row) => {
+  const items = row.querySelectorAll('.grid-item');
+
+  items.forEach((item) => {
+    item.addEventListener('click', () => {
+      items.forEach((el) => el.classList.remove('active'));
+      
+      item.classList.add('active');
+    });
+  });
+});
+
 document.querySelectorAll('.color-row').forEach((row) => {
   const items = row.querySelectorAll('.color-row-item');
 
