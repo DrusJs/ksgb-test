@@ -339,6 +339,8 @@ body.clear .bottom-switch {
 .bottom-switch .switch.active {
     border: 1px solid #F3F5F9;
     background-color: #F3F5F9;
+
+    
 }
 
 .bottom-switch .switch img {
@@ -352,7 +354,7 @@ body.clear .bottom-switch {
 .main-menu-container {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 16px;
     position: fixed;
     top: 86px;
     left: 0px;
@@ -771,7 +773,7 @@ body.clear .bottom-switch {
     max-width: 500px;
     transition: right 0.4s ease-in-out;
     pointer-events: none;
-    height: calc(100dvh - 94px);
+    height: calc(100dvh - 96px);
     border-radius: 7px;
 }
 
@@ -871,7 +873,7 @@ body.clear .bottom-switch {
     left: 0px;
     width: 100%;
     border-radius: 7px;
-    height: calc(100dvh - 222px);
+    height: calc(100dvh - 228px);
     background-color: #FCFCFC;
     padding: 20px 30px;
     gap: 10px;
