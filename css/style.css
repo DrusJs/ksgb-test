@@ -669,17 +669,16 @@ body.clear .bottom-switch {
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    border: 1px solid transparent;
+    border: 2px solid transparent;
     cursor: pointer;
 }
 .grid-item.long {
-    margin-bottom: 40px;
     display: flex;
     flex-direction: column;
 }
 
 .grid-item.active {
-    border: 1px solid #B5D884;      
+    border: 2px solid #B5D884;      
 }
 
 .title {
@@ -692,7 +691,6 @@ body.clear .bottom-switch {
 .grid-item.long .img-bg {
     background-color: #F3F5F9;
     display: flex;
-    align-items: center;
     justify-content: center;
     height: 128px;
     width: 128px;
@@ -719,12 +717,17 @@ body.clear .bottom-switch {
     background-size: 16px;
     background-position: bottom 6px right 6px;
     background-color: #EBF3FE;
+    border-radius: 7px 7px 0 0;  
 
     pointer-events: none;
 }
 
 .grid-item.long.active p {
-    background-color: #EBF3FE;    
+    background-color: #EBF3FE;  
+    border-radius: 0 0 7px 7px;  
+}
+.grid-item.long.active {
+    background-color: #EBF3FE;  
 }
 
 .bottom-tag {
