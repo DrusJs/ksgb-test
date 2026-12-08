@@ -761,7 +761,7 @@ body.clear .bottom-switch {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    padding: 20px 10px 5px;
+    padding: 20px 30px 5px;
     background-color: rgba(255, 255, 255, 0.8);
     position: fixed;
     z-index: 22;
@@ -1262,6 +1262,7 @@ body.clear .bottom-switch {
 
 .menu-block.scroll-container.long {
     width: 500px;
+    padding: 20px 30px 5px;
 }
 
 
