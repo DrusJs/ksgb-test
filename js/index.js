@@ -11,6 +11,15 @@ document.getElementById('basket-button').addEventListener('click', function() {
     document.querySelector('.base-actions').classList.toggle('active');
 });
 
+document.querySelectorAll('.favorite-accordion-head').forEach(function(head) {
+    head.addEventListener('click', function() {
+        this.closest('.favorite-accordion').classList.toggle('active');
+    });
+});
+document.querySelector('#bg-toggle').addEventListener('click', function() {
+   document.body.classList.toggle("clear")
+});
+
 const menuButtons = document.querySelectorAll('[data-menu]');
 const header = document.querySelector('#header-title h2');
 const headerSpan = document.querySelector('#header-title span');
@@ -96,20 +105,7 @@ document.querySelectorAll('[data-subtitle]').forEach((el) => {
   });
 });
 
-document.querySelectorAll('.favorite-accordion-price .price-visible-button').forEach(function(btn) {
-    btn.addEventListener('click', function() {        
-        if (this.closest('.favorite-accordion-price').classList.contains('active')) {
-            this.closest('.favorite-accordion-price').classList.remove('js-sale-visible');            
-        }
 
-        this.closest('.favorite-accordion-price').classList.toggle('active');
-    });
-});
-document.querySelectorAll('.favorite-accordion-price .sale-visible-button').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-        this.closest('.favorite-accordion-price').classList.toggle('js-sale-visible');
-    });
-});
 
 document.querySelectorAll('.accordion-head').forEach(function(btn) {
     btn.addEventListener('click', function() {
@@ -219,20 +215,7 @@ document.getElementById('sale-visible-button').addEventListener('click', functio
 
 
 
-document.querySelectorAll('.favorite-accordion-info').forEach(function(item) {
-    item.addEventListener('click', function() {
-        let currentItem = this.closest('.favorite-accordion-item');
-        
-        if (currentItem.classList.contains('active')) {
-            currentItem.classList.remove('active');
-        } else {
-            document.querySelectorAll('.favorite-accordion-item.active').forEach(function(activeItem) {
-                activeItem.classList.remove('active');
-            });
-            currentItem.classList.add('active');
-        }
-    });
-});
+
 
 document.querySelectorAll('.field-head').forEach(function(item) {
     let currentItem = item.closest('fieldset');
@@ -331,6 +314,36 @@ acceptfitler.addEventListener('click', function() {
     filtercontent.classList.remove('active');
 });
 
+
+document.querySelectorAll('.favorite-accordion-info').forEach(function(item) {
+    item.addEventListener('click', function() {
+        let currentItem = this.closest('.favorite-accordion-item');
+        
+        if (currentItem.classList.contains('active')) {
+            currentItem.classList.remove('active');
+        } else {
+            document.querySelectorAll('.favorite-accordion-item.active').forEach(function(activeItem) {
+                activeItem.classList.remove('active');
+            });
+            currentItem.classList.add('active');
+        }
+    });
+});
+
+document.querySelectorAll('.favorite-accordion-price .price-visible-button').forEach(function(btn) {
+    btn.addEventListener('click', function() {        
+        if (this.closest('.favorite-accordion-price').classList.contains('active')) {
+            this.closest('.favorite-accordion-price').classList.remove('js-sale-visible');            
+        }
+
+        this.closest('.favorite-accordion-price').classList.toggle('active');
+    });
+});
+document.querySelectorAll('.favorite-accordion-price .sale-visible-button').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        this.closest('.favorite-accordion-price').classList.toggle('js-sale-visible');
+    });
+});
 
 const accordionInputs = document.querySelectorAll('.favorite-accordion-input');
     
