@@ -189,7 +189,7 @@ body *::-webkit-scrollbar-thumb {
     visibility: hidden;
     pointer-events: none;
     position: absolute;
-    bottom: 0px;
+    bottom: 8px;
 }
 
 .bottom-container.space {
@@ -547,14 +547,20 @@ body.clear .bottom-switch {
     height: 48px;
 }
 
+.color-row-title {
+    font-size: 10px;
+    width: 48px;
+    height: 48px;    
+}
+
 .color-row-item span {
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 500;
     color: #333333;
     position: absolute;
     z-index: 2;
     left: 0;
-    bottom: -14px;
+    bottom: -13px;
     display: none;
 }
 
