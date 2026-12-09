@@ -600,10 +600,6 @@ body *::-webkit-scrollbar-thumb {
     width: 52px;
 }
 
-.color-row-item.active span {
-    display: block;
-}
-
 .color-row-item img {
     object-fit: cover;
     min-height: 158px;
