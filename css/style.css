@@ -171,8 +171,8 @@ body *::-webkit-scrollbar-thumb {
     right: -3px;
 }
 
-.bottom-section {
-}
+/* .bottom-section {
+} */
 
 .bottom-container {
     width: 824px;
@@ -220,9 +220,9 @@ body *::-webkit-scrollbar-thumb {
     font-weight: 900;
 }
 
-.actions {
+/* .actions {
 
-}
+} */
 
 .actions-flex {
     display: flex;
