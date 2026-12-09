@@ -172,9 +172,6 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .bottom-section {
-    position: absolute;
-    bottom: 0px;
-    left: calc(50% - 412px);
 }
 
 .bottom-container {
@@ -190,6 +187,8 @@ body *::-webkit-scrollbar-thumb {
     pointer-events: none;
     position: absolute;
     bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .bottom-container.active {
