@@ -168,7 +168,7 @@ document.querySelectorAll('.pam-grid').forEach((row) => {
   });
 });
 
-document.querySelectorAll('.color-row').forEach((row) => {
+document.querySelectorAll('.js-material, .js-color').forEach((row) => {
   const items = row.querySelectorAll('.color-row-item');
 
   items.forEach((item) => {
