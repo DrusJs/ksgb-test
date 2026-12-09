@@ -341,7 +341,7 @@ body *::-webkit-scrollbar-thumb {
 .bottom-switch .switch span {
     font-size: 12px;
 }
-
+/* fix */
 .main-menu-container {
     display: flex;
     flex-direction: column;
@@ -349,7 +349,7 @@ body *::-webkit-scrollbar-thumb {
     position: fixed;
     top: 86px;
     left: 0px;
-    background-color: rgba(255, 255, 255, 1);
+    background-color: #F6FAFE;
     border-radius: 6px;
     padding: 10px 18px 26px 18px;
     height: calc(100dvh - 94px);
