@@ -182,15 +182,11 @@ document.querySelectorAll('.js-material, .js-color').forEach((row) => {
 
 document.querySelectorAll('.bottom-switch').forEach((row) => {
   const items = row.querySelectorAll('.switch');
-  const grids = row.nextElementSibling.querySelectorAll('.settings-grid');
 
-  items.forEach((item, index) => {
+  items.forEach((item) => {
     item.addEventListener('click', () => {
       items.forEach((el) => el.classList.remove('active'));
-      grids.forEach((el) => el.classList.remove('active'));
-
       item.classList.add('active');
-      grids[index]?.classList.add('active');
     });
   });
 });

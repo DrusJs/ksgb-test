@@ -203,6 +203,7 @@ body *::-webkit-scrollbar-thumb {
     grid-template-columns: 180px 1fr;
     padding: 10px 0;
     border-bottom: 1px solid #818181;
+    max-height: 41px;
 }
 
 .bottom-header .head {
@@ -455,6 +456,7 @@ body *::-webkit-scrollbar-thumb {
 
 .bottom-settings {
     display: flex;
+    padding-top: 20px;
 }
 
 .settings-grid {
@@ -477,6 +479,12 @@ body *::-webkit-scrollbar-thumb {
     gap: 12px;
 }
 
+
+
+.settings-col.js-material {
+    min-width: 414px;
+}
+
 .bottom-settings > .settings-col {
     gap: 6px;
 }
@@ -485,11 +493,10 @@ body *::-webkit-scrollbar-thumb {
     border-left: none;
     padding-left: 0;
     padding-right: 10px;
-    margin-top: 20px;
     min-width: 200px;
 }
 
-.settings-grid .settings-col:last-child {
+.bottom-settings .settings-col:last-child {
     padding-right: 0px;
 }
 
@@ -545,6 +552,11 @@ body *::-webkit-scrollbar-thumb {
     height: 48px;
     background-color: #333333;   
     border-radius: 4px;
+}
+
+.js-material .color-row-item .clr {
+    width: auto;
+    min-width: auto;
 }
 
 .color-row.sm .color-row-item {
