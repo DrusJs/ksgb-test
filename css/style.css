@@ -465,17 +465,6 @@ body *::-webkit-scrollbar-thumb {
     padding-top: 20px;
 }
 
-.settings-grid {
-    display: none;
-    grid-template-columns: 2fr 1fr;
-    margin-top: 20px;
-    min-height: 110px;
-}
-
-.settings-grid.active {
-    display: grid;
-}
-
 .settings-col {
     border-left: 1px solid #818181;
     padding-left: 10px;
@@ -484,8 +473,6 @@ body *::-webkit-scrollbar-thumb {
     flex-direction: column;
     gap: 12px;
 }
-
-
 
 .settings-col.js-material {
     min-width: 414px;
