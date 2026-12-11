@@ -972,7 +972,7 @@ body *::-webkit-scrollbar-thumb {
 .abs-button-pin {
     position: absolute;
     top: 12px;
-    right: 12px;
+    right: 106px;
     z-index: 1;
     width: 22px;
     height: 22px;
@@ -998,7 +998,7 @@ body *::-webkit-scrollbar-thumb {
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding: 14px 38px 14px 16px;
+    padding: 8px 106px;
     background-color: #F3F5F9;
     border: 1px solid transparent;
     border-radius: 7px;
