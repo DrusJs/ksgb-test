@@ -202,6 +202,18 @@ document.querySelectorAll('[data-bottom]').forEach((btn) => {
   }
 });
 
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('.base-action-button');
+  if (!btn) return;
+
+  const pairId = btn.dataset.pair;
+  const group = document.querySelectorAll(`.base-action-button[data-pair="${pairId}"]`);
+
+  group.forEach(el => {
+    el.classList.toggle('hidden');
+  });
+});
+
 
 document.querySelectorAll('.abs-button-pin').forEach((btn) => {
     btn.addEventListener('click', () => {
