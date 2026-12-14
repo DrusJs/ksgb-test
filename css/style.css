@@ -972,7 +972,7 @@ body *::-webkit-scrollbar-thumb {
 .abs-button-pin {
     position: absolute;
     top: 12px;
-    right: 106px;
+    right: 20px;
     z-index: 1;
     width: 22px;
     height: 22px;
@@ -998,7 +998,7 @@ body *::-webkit-scrollbar-thumb {
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding: 8px 106px;
+    padding: 8px 20px;
     background-color: #F3F5F9;
     border: 1px solid transparent;
     border-radius: 7px;
@@ -1038,7 +1038,7 @@ body *::-webkit-scrollbar-thumb {
     background-repeat: no-repeat;
     background-size: 20px;
     border: 1px solid #B5D884;
-    background-position: bottom 8px right 10px;
+    background-position: bottom 8px right 20px;
 
     pointer-events: none;
 }
@@ -1291,6 +1291,11 @@ body *::-webkit-scrollbar-thumb {
     padding: 20px 10px 5px;
 }
 
+
+.menu-plitka .scroll-container,
+.menu-scroll {
+    padding: 0px 87px 0px 77px;
+}
 
 .menu-block.active {
     display: flex;
