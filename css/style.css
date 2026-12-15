@@ -1302,14 +1302,14 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .menu-block.scroll-container.long {
-    width: 500px;
-    padding: 20px 10px 5px;
+    width: 340px;
+    padding: 20px 4px 5px;
 }
 
 
 .menu-plitka .scroll-container,
 .menu-scroll {
-    padding: 0px 87px 0px 77px;
+    padding: 0px 6px;
 }
 
 .menu-block.active {
@@ -1964,8 +1964,9 @@ body *::-webkit-scrollbar-thumb {
 .filter-head {
     display: flex;
     align-items: center;
-    padding: 14px 0 20px 0;
-    margin-bottom: 20px;
+    padding: 14px 0 20px;
+    margin: 0 6px 20px;
+    /* margin-bottom: 20px; */
     border-bottom: 1px solid #333333;
     cursor: pointer;
 }
