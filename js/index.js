@@ -64,9 +64,15 @@ if (menuButtons.length > 0) {
       if (willOpen) {
         header.textContent = targetMenu.getAttribute('data-title') || '';
         headerParent.classList.add('show');
+        if (button.hasAttribute('data-headeredit')) {
+          headerParent.classList.add('edit');
+        } else {
+          headerParent.classList.remove('edit');
+        }
         syncHeaderSubtitle(targetMenu);
       } else {
         headerParent.classList.remove('show');
+        headerParent.classList.remove('edit');
         if (headerSpan) {
           headerSpan.textContent = '';
           headerSpan.style.display = 'none';
@@ -105,6 +111,29 @@ document.querySelectorAll('[data-subtitle]').forEach((el) => {
   });
 });
 
+const backButton = document.querySelector('.header-button-back');
+
+if (backButton) {
+  backButton.addEventListener('click', function () {
+    document.querySelectorAll('.menu-block.active').forEach(el => {
+      el.classList.remove('active');
+    });
+
+    document.querySelectorAll('.bottom-container.active').forEach(el => {
+      el.classList.remove('active');
+    });
+
+    menuButtons.forEach(btn => btn.classList.remove('active'));
+
+    if (headerParent) {
+      headerParent.classList.remove('show', 'edit');
+    }
+    if (headerSpan) {
+      headerSpan.textContent = '';
+      headerSpan.style.display = 'none';
+    }
+  });
+}
 
 
 document.querySelectorAll('.accordion-head').forEach(function(btn) {
@@ -182,11 +211,19 @@ document.querySelectorAll('.js-material, .js-color').forEach((row) => {
 
 document.querySelectorAll('.bottom-switch').forEach((row) => {
   const items = row.querySelectorAll('.switch');
-
+  let isPamEdit = row.querySelector('[data-editoption]')
   items.forEach((item) => {
     item.addEventListener('click', () => {
       items.forEach((el) => el.classList.remove('active'));
       item.classList.add('active');
+      
+      if (isPamEdit) {
+        let ind = item.getAttribute('data-editoption')
+        const editTab = document.querySelectorAll('[data-editpam]')
+        
+        editTab.forEach(tab => { tab.classList.add('hidden') })
+        editTab[ind].classList.remove('hidden')
+      }
     });
   });
 });
@@ -215,7 +252,13 @@ document.addEventListener('click', (e) => {
 });
 
 
-document.querySelectorAll('.abs-button-pin, [data-active]').forEach((btn) => {
+document.querySelectorAll('[data-active]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('active');
+    });
+});
+
+document.querySelectorAll('.abs-button-pin').forEach((btn) => {
     btn.addEventListener('click', () => {
       btn.classList.toggle('active');
     });

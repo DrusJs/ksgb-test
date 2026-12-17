@@ -489,6 +489,19 @@ body *::-webkit-scrollbar-thumb {
     min-width: 200px;
 }
 
+.bottom-switch + .bottom-settings .settings-col:first-child {
+    border-left: none;
+    padding-left: 0;
+}
+.bottom-switch + .bottom-settings .settings-col:first-child .settings-size {
+    margin-top: 12px;
+}
+.bottom-switch + .bottom-settings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+
 .bottom-settings .settings-col:last-child {
     padding-right: 0px;
 }
@@ -512,6 +525,47 @@ body *::-webkit-scrollbar-thumb {
 
 .settings-btn img {
     width: 13px;
+}
+
+.settings-size {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.settings-size input {
+    display: none;
+}
+
+.settings-size p {
+    font-size: 10px;
+    color: #333333;
+    min-width: 55px;
+    width: 55px;
+    display: block;
+}
+
+.settings-size input+label {
+    width: 36px;
+    min-width: 36px;
+    text-align: center;
+    padding: 5px 2px;
+    border-radius: 7px;
+    height: 27px;
+    background-color: #F3F5F9;
+    border: 1px solid #F3F5F9;
+    color: #333333;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.settings-size input:checked+label {
+    border: 1px solid #B5D884;    
+}
+
+.settings-size input:disabled+label {
+    opacity: 0.4;
+    pointer-events: none;   
 }
 
 .color-row {
@@ -689,10 +743,9 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .grid-item {
-    /* background-color: #F3F5F9; */
-    background-color: transparent;
+    background-color: #F3F5F9;
     width: 128px;
-    height: 158px;
+    height: 128px;
     border-radius: 7px;
     position: relative;
     display: flex;
@@ -704,7 +757,9 @@ body *::-webkit-scrollbar-thumb {
 }
 .grid-item.long {
     display: flex;
+    height: 158px;
     flex-direction: column;
+    background-color: transparent;
 }
 
 .grid-item.active {
@@ -989,6 +1044,11 @@ body *::-webkit-scrollbar-thumb {
 
 .abs-button-edit {
     display: none;
+}
+
+.grid-item .abs-button-pin {
+    top: 6px;
+    right: 6px;
 }
 
 
@@ -1279,6 +1339,31 @@ body *::-webkit-scrollbar-thumb {
     overflow-y: auto;
     height: calc(100dvh - 130px);
     padding-right: 10px;
+}
+
+.outer-scroll-container .scroll-container {
+    height: calc(100dvh - 228px);    
+}
+
+.pam-stella {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 26px;
+    padding: 2px 18px 2px 4px;
+    border-radius: 7px;
+    background-color: #F3F5F9;
+}
+.pam-stella img {
+    width: 63px;
+}
+
+.pam-stella p span {
+    font-weight: 900;
+}
+
+.pam-stella svg {
+    margin-left: auto;
 }
 
 .scroll-container.no-spacing {
@@ -1952,7 +2037,7 @@ body *::-webkit-scrollbar-thumb {
 .menu-block-inner .menu-scroll {
     overflow-x: hidden;
     overflow-y: auto;
-    height: calc(100vh - 150px);
+    height: calc(100vh - 215px);
 }
 
 .filter-form {
