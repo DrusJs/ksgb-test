@@ -489,14 +489,14 @@ body *::-webkit-scrollbar-thumb {
     min-width: 200px;
 }
 
-.bottom-switch + .bottom-settings .settings-col:first-child {
+.bottom-settings.twin .settings-col:first-child {
     border-left: none;
     padding-left: 0;
 }
-.bottom-switch + .bottom-settings .settings-col:first-child .settings-size {
+.bottom-settings.twin .settings-col:first-child .settings-size {
     margin-top: 12px;
 }
-.bottom-switch + .bottom-settings {
+.bottom-settings.twin {
     display: grid;
     grid-template-columns: 1fr 1fr;
 
