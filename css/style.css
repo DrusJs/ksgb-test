@@ -1360,6 +1360,8 @@ body *::-webkit-scrollbar-thumb {
 }
 .pam-stella img {
     width: 63px;
+    height: 63px;
+    object-fit: contain;
 }
 
 .pam-stella p span {
