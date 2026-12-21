@@ -1370,6 +1370,7 @@ body *::-webkit-scrollbar-thumb {
 
 .pam-stella svg {
     margin-left: auto;
+    transform: rotate(180deg);
 }
 
 .scroll-container.no-spacing {
