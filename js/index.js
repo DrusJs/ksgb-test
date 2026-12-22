@@ -303,7 +303,22 @@ document.querySelectorAll('.copy-num-button').forEach(function(item) {
     });
 });
 
+const sizeGroups = document.querySelectorAll('.settings-size');
 
+sizeGroups.forEach(group => {
+  const buttons = group.querySelectorAll('.size-select');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      if (button.classList.contains('disabled')) {
+        return;
+      }
+
+      buttons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+    });
+  });
+});
 
 
 document.querySelectorAll('.js-toggle').forEach(function(btn) {

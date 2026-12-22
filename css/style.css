@@ -532,12 +532,9 @@ body *::-webkit-scrollbar-thumb {
 .settings-size {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
 }
 
-.settings-size input {
-    display: none;
-}
 
 .settings-size p {
     font-size: 10px;
@@ -547,7 +544,7 @@ body *::-webkit-scrollbar-thumb {
     display: block;
 }
 
-.settings-size input+label {
+.settings-size .size-select {
     width: 38px;
     min-width: 38px;
     text-align: center;
@@ -561,11 +558,17 @@ body *::-webkit-scrollbar-thumb {
     cursor: pointer;
 }
 
-.settings-size input:checked+label {
+.settings-size.sm .size-select {
+    width: 30px;
+    min-width: 30px;
+    padding: 5px ;
+}
+
+.settings-size .size-select.active {
     border: 1px solid #B5D884;    
 }
 
-.settings-size input:disabled+label {
+.settings-size .size-select.disabled {
     opacity: 0.4;
     pointer-events: none;   
 }
