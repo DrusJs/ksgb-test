@@ -547,7 +547,6 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .settings-size .size-select {
-    width: 38px;
     min-width: 38px;
     text-align: center;
     padding: 5px 2px;
@@ -561,7 +560,6 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .settings-size.sm .size-select {
-    width: 30px;
     min-width: 30px;
     padding: 5px ;
 }
