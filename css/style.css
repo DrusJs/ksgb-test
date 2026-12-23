@@ -496,13 +496,14 @@ body *::-webkit-scrollbar-thumb {
 .bottom-settings.twin .settings-col:first-child {
     border-left: none;
     padding-left: 0;
+    min-width: 380px;
 }
 .bottom-settings.twin .settings-col:first-child .settings-size {
     margin-top: 12px;
 }
 .bottom-settings.twin {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 380px 1fr;
 
 }
 
@@ -553,7 +554,7 @@ body *::-webkit-scrollbar-thumb {
     border-radius: 7px;
     height: 27px;
     background-color: #F3F5F9;
-    border: 1px solid #F3F5F9;
+    border: 2px solid #F3F5F9;
     color: #333333;
     font-size: 12px;
     cursor: pointer;
@@ -565,7 +566,8 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .settings-size .size-select.active {
-    border: 1px solid #B5D884;    
+    border: 2px solid #B5D884;   
+    background-color: #ECF3FE;    
 }
 
 .settings-size .size-select.disabled {
