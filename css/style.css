@@ -503,7 +503,7 @@ body *::-webkit-scrollbar-thumb {
 }
 .bottom-settings.twin {
     display: grid;
-    grid-template-columns: 380px 1fr;
+    grid-template-columns: 395px 1fr;
 
 }
 
