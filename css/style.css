@@ -503,7 +503,7 @@ body *::-webkit-scrollbar-thumb {
 }
 .bottom-settings.twin {
     display: grid;
-    grid-template-columns: 395px 395px;
+    grid-template-columns: 395px 1fr;
 
 }
 
@@ -548,8 +548,7 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .settings-size .size-select {
-    /* min-width: 38px; */
-    min-width: fit-content;
+    min-width: 38px;
     text-align: center;
     padding: 5px 2px;
     border-radius: 7px;
@@ -562,7 +561,7 @@ body *::-webkit-scrollbar-thumb {
 }
 
 .settings-size.sm .size-select {
-    /* min-width: 30px; */
+    min-width: 30px;
     padding: 5px ;
 }
 
